@@ -148,5 +148,5 @@ docker run --rm fintech-test-runner
 ## 👤 Author
 * **Vishal Prajapati** — *Senior Software Engineer | Java • Spring Boot • Microservices • Distributed Systems*
 * **Portfolio:** [defendloop.io](https://defendloop.io)
-* **LinkedIn:** [linkedin.com/in/vishalprajapati2k25](https://www.linkedin.com/in/vishalprajapati2k25)
+* **LinkedIn:** [www.linkedin.com/in/vprajapati-dev](https://www.linkedin.com/in/vprajapati-dev)
 * **Education & Community:** Founder of [ITFreeSource Academy](https://academy.itfreesource.com)
